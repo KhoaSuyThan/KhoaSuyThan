@@ -5,6 +5,12 @@ Toàn bộ các cập nhật và thay đổi mã nguồn của dự án sẽ đ�
 Định dạng dựa trên [Keep a Changelog](https://keepachangelog.com/vi/1.0.0/).
 
 ---
+## [2026-12-06] - Đồng Bộ Lại Profile GitHub Về Tài Khoản KhoaSuyThan
+### Đã thay đổi (Changed)
+- **Cập nhật định danh tài khoản trong `README.md`**: Khôi phục toàn bộ liên kết GitHub, nhãn `PLAYER: @KhoaSuyThan` và các thẻ thống kê (GitHub Stats, Top Languages, Streak Stats) về tài khoản `KhoaSuyThan`.
+- **Cập nhật đường dẫn hoạt ảnh Snake SVG**: Chuyển URL nguồn `snake-dark.svg` và `snake-light.svg` về repository `KhoaSuyThan/KhoaSuyThan/output/`.
+- **Cập nhật URL Remote Git**: Đồng bộ địa chỉ `origin` về `https://github.com/KhoaSuyThan/KhoaSuyThan.git`.
+
 ## [2026-11-23] - Đồng Bộ Profile GitHub Theo Tên Người Dùng Mới
 ### Đã thay đổi (Changed)
 - **Cập nhật định danh tài khoản trong `README.md`**: Chuyển toàn bộ liên kết cá nhân, badge thống kê (GitHub Stats, Top Languages, Streak Stats), nhãn Arcade Player sang tài khoản mới `@khoanvl-tesoglobal`.
